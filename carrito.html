@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tu Carrito - La Anteojería</title>
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 2rem;
+      background-color: #f9f9f9;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      background-color: #fff;
+      border: 1px solid #ccc;
+    }
+
+    th,
+    td {
+      padding: 0.75rem;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+
+    th {
+      background-color: #eee;
+    }
+
+    input[type="number"] {
+      width: 60px;
+      padding: 0.25rem;
+    }
+
+    button {
+      background-color: #de3b29;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #e74c3c;
+    }
+
+    .total {
+      text-align: right;
+      font-weight: bold;
+      margin-top: 1rem;
+      font-size: 1.2rem;
+    }
+
+    .volver {
+      display: inline-block;
+      margin-top: 2rem;
+      text-decoration: none;
+      background-color: #3498db;
+      color: white;
+      padding: 0.6rem 1rem;
+      border-radius: 4px;
+    }
+
+    .volver:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <h1>La Anteojería</h1>
+    </div>
+  </header>
+
+  <h1>Tu Carrito de Compras</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Producto</th>
+        <th>Precio</th>
+        <th>Cantidad</th>
+        <th>Total</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="lista-carrito">
+    </tbody>
+  </table>
+
+  <p class="total">Total: <span id="total-carrito">$0</span></p>
+
+  <a href="index.html" class="volver">← Seguir comprando</a>
+
+  <script src="./assets/js/carrito.js"></script>
+</body>
+
+</html>
